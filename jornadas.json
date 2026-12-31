@@ -1,0 +1,1028 @@
+{
+ "jornadas": [
+  {
+   "j": 32,
+   "sub": "Premier League y Premiership escocesa, 26 y 27 de diciembre de 2026",
+   "close": "2026-12-26T13:30:00+01:00",
+   "upd": "25 de diciembre",
+   "m": [
+    {
+     "a": "Aston Villa",
+     "b": "Leeds",
+     "k": "Sáb 13:30",
+     "c": [
+      44,
+      27,
+      29
+     ],
+     "l": [
+      62,
+      23,
+      15
+     ],
+     "p": [
+      42,
+      28,
+      30
+     ],
+     "pa": 7,
+     "pb": 5,
+     "fa": "EVEEVV",
+     "fb": "VVDVEV",
+     "h": [
+      5,
+      2,
+      2,
+      1
+     ],
+     "lg": "Premier",
+     "w": "Partido más igualado de lo que dice el boleto. El Leeds va por delante en la tabla y solo ha encajado 12 goles en 16 jornadas, por 23 del Villa.",
+     "i": "Villa sin Onana, Goretzka, Lindelöf ni João Gomes (sancionado). Leeds sin Ampadu (sancionado); Stach y Gudmundsson, casi descartados.",
+     "q": "El Villa jugó el lunes 21 en casa del Chelsea: cuatro días de descanso entre partidos."
+    },
+    {
+     "a": "Everton",
+     "b": "Sunderland",
+     "k": "Sáb 16:00",
+     "c": [
+      50,
+      28,
+      22
+     ],
+     "l": [
+      66,
+      23,
+      11
+     ],
+     "p": [
+      52,
+      27,
+      21
+     ],
+     "pa": 14,
+     "pb": 16,
+     "fa": "EDEDVD",
+     "fb": "DVDEDE",
+     "h": [
+      2,
+      0,
+      1,
+      1
+     ],
+     "lg": "Premier",
+     "w": "El Sunderland pierde a sus dos referencias y apenas genera (0,97 goles esperados en los últimos cinco). El 1 es bueno, aunque muy jugado.",
+     "i": "Everton sin Garner (sancionado). Sunderland sin Xhaka ni Brobbey, con otros seis jugadores en duda.",
+     "q": "Los dos necesitan puntos para alejarse del descenso."
+    },
+    {
+     "a": "Fulham",
+     "b": "Brighton",
+     "k": "Sáb 16:00",
+     "c": [
+      24,
+      26,
+      50
+     ],
+     "l": [
+      18,
+      21,
+      61
+     ],
+     "p": [
+      22,
+      27,
+      51
+     ],
+     "pa": 17,
+     "pb": 3,
+     "fa": "EDEEDD",
+     "fb": "EEEVEV",
+     "h": [
+      5,
+      4,
+      1,
+      0
+     ],
+     "lg": "Premier",
+     "w": "El Brighton es tercero, con +21 de diferencia de goles. El Fulham solo ha ganado 2 de 16. El aviso: en los cinco últimos precedentes en su campo, el Fulham no perdió.",
+     "i": "Fulham sin Robinson ni Charles (sancionados), Sessegnon, King y Bobb. Brighton sin Dunk ni Mitoma.",
+     "q": "Fulham empata mucho (7 de 16): la X es la cobertura lógica."
+    },
+    {
+     "a": "Ipswich",
+     "b": "Brentford",
+     "k": "Sáb 16:00",
+     "c": [
+      21,
+      23,
+      56
+     ],
+     "l": [
+      16,
+      18,
+      66
+     ],
+     "p": [
+      19,
+      23,
+      58
+     ],
+     "pa": 19,
+     "pb": 6,
+     "fa": "DEDDDD",
+     "fb": "VVEEVD",
+     "h": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "lg": "Premier",
+     "w": "Cuatro derrotas seguidas del Ipswich y 0,6 goles por partido en los últimos cinco. El Brentford es sexto.",
+     "i": "Ipswich sin Palacios ni Furlong; Davis y Philogene, pendientes tras una enfermedad. Brentford sin Kelleher, su portero (sancionado), Collins, Hickey ni Henry.",
+     "q": "El Ipswich destituyó a Gary O'Neil: posible reacción con Sone Aluko al mando."
+    },
+    {
+     "a": "Tottenham",
+     "b": "Bournemouth",
+     "k": "Sáb 16:00",
+     "c": [
+      42,
+      27,
+      31
+     ],
+     "l": [
+      59,
+      25,
+      16
+     ],
+     "p": [
+      40,
+      29,
+      31
+     ],
+     "pa": 12,
+     "pb": 11,
+     "fa": "VVEEDD",
+     "fb": "EDDDDE",
+     "h": [
+      6,
+      3,
+      1,
+      2
+     ],
+     "lg": "Premier",
+     "w": "Dos equipos en mala racha y pegados en la tabla. El Bournemouth genera más de lo que marca (2,0 goles esperados en los últimos cinco). El 1 está muy sobreapostado.",
+     "i": "Tottenham sin Xavi Simons, Odobert, Sávio, Mudryk ni Adarabioyo. Bournemouth sin Tóth, Juanlu ni Araujo.",
+     "q": "Buen sitio para gastar un doble o un triple."
+    },
+    {
+     "a": "Hull City",
+     "b": "Liverpool",
+     "k": "Sáb 18:30",
+     "c": [
+      15,
+      22,
+      63
+     ],
+     "l": [
+      13,
+      16,
+      71
+     ],
+     "p": [
+      16,
+      23,
+      61
+     ],
+     "pa": 9,
+     "pb": 4,
+     "fa": "VVEVVD",
+     "fb": "VDDEVV",
+     "h": null,
+     "lg": "Premier",
+     "w": "El Hull es noveno y llega bien, pero juega con siete bajas. La calidad del Liverpool debería bastar.",
+     "i": "Hull sin Coyle ni McBurnie, entre siete bajas. Liverpool sin Araújo (sancionado), Ekitike, Endo ni Leoni; Van Dijk, duda. Hay jugadores enfermos en la plantilla.",
+     "q": "El 2 se juega un 71%: suma poco al premio, pero es de los más fiables."
+    },
+    {
+     "a": "Newcastle",
+     "b": "Man. City",
+     "k": "Sáb 21:00",
+     "c": [
+      25,
+      24,
+      51
+     ],
+     "l": [
+      19,
+      21,
+      60
+     ],
+     "p": [
+      28,
+      25,
+      47
+     ],
+     "pa": 8,
+     "pb": 2,
+     "fa": "DVVDVV",
+     "fb": "VEDEVV",
+     "h": [
+      10,
+      2,
+      3,
+      5
+     ],
+     "lg": "Premier",
+     "w": "El City es segundo, pero el Newcastle ha ganado cuatro de sus últimos seis y St. James' Park aprieta: el City solo ganó 5 de los últimos 10 allí.",
+     "i": "Newcastle sin Wissa (sancionado); Burn, duda. City sin Kovačić.",
+     "q": "Maresca avisa de que Haaland no puede jugar todos los partidos."
+    },
+    {
+     "a": "Coventry",
+     "b": "Chelsea",
+     "k": "Dom 15:00",
+     "c": [
+      21,
+      22,
+      57
+     ],
+     "l": [
+      12,
+      14,
+      74
+     ],
+     "p": [
+      23,
+      24,
+      53
+     ],
+     "pa": 15,
+     "pb": 10,
+     "fa": "VDVDDE",
+     "fb": "DDVVED",
+     "h": null,
+     "lg": "Premier",
+     "w": "El Chelsea es favorito, pero décimo y con defensa remendada. Un 74% de apuestas al 2 es demasiado. El Coventry encajó un 0-6 con el Villa hace dos semanas.",
+     "i": "Coventry sin Wright, Awoniyi ni Eccles; Rudoni, duda. Chelsea sin Colwill (sancionado), James, Hato ni Emegha. Vuelve João Pedro.",
+     "q": "El Chelsea perdió 0-2 con el Villa el lunes 21 y tiene cinco días de descanso."
+    },
+    {
+     "a": "Man. United",
+     "b": "Nottingham Forest",
+     "k": "Dom 17:30",
+     "c": [
+      47,
+      25,
+      28
+     ],
+     "l": [
+      57,
+      24,
+      19
+     ],
+     "p": [
+      41,
+      28,
+      31
+     ],
+     "pa": 20,
+     "pb": 13,
+     "fa": "DDVEDD",
+     "fb": "DVEEEV",
+     "h": [
+      5,
+      4,
+      0,
+      1
+     ],
+     "lg": "Premier",
+     "w": "La sorpresa más clara de la jornada. El United es colista y ha encajado 35 goles; el Forest lleva cinco jornadas sin perder. Old Trafford aún pesa: 4 de 5 allí para el United.",
+     "i": "United sin Yoro; Lisandro Martínez y De Ligt, duda. Forest sin Wood, Savona, McAtee ni Murillo (sancionado).",
+     "q": "El United juega por salir del descenso, a dos puntos."
+    },
+    {
+     "a": "Celtic",
+     "b": "Motherwell",
+     "k": "Sáb 16:00",
+     "c": [
+      78,
+      13,
+      9
+     ],
+     "l": [
+      84,
+      9,
+      7
+     ],
+     "p": [
+      78,
+      14,
+      8
+     ],
+     "pa": 2,
+     "pb": 8,
+     "fa": "VDVVVV",
+     "fb": "DVEDDV",
+     "h": [
+      10,
+      8,
+      2,
+      0
+     ],
+     "lg": "Escocia",
+     "w": "Fijo. Cuatro victorias seguidas y ninguna derrota en los diez últimos precedentes en Celtic Park.",
+     "i": "Celtic sin Johnston, Osmand ni Baur; McGregor, duda seria.",
+     "q": "Si gana puede ponerse líder de forma provisional."
+    },
+    {
+     "a": "Dundee",
+     "b": "St. Mirren",
+     "k": "Sáb 16:00",
+     "c": [
+      41,
+      25,
+      34
+     ],
+     "l": [
+      46,
+      30,
+      24
+     ],
+     "p": [
+      38,
+      28,
+      34
+     ],
+     "pa": 9,
+     "pb": 7,
+     "fa": "VVDDDV",
+     "fb": "DDVDVE",
+     "h": [
+      20,
+      9,
+      4,
+      7
+     ],
+     "lg": "Escocia",
+     "w": "Tres puntos los separan y los dos suman 22 goles. El Dundee llega como peor equipo en forma de la liga, pero ganó los tres últimos en casa a este rival.",
+     "i": "Dundee sin Robertson ni Murray, con tres dudas. St. Mirren sin Ayunga, Dijksteel ni Baccus.",
+     "q": "El 2 está infravalorado por el público."
+    },
+    {
+     "a": "Falkirk",
+     "b": "Dundee United",
+     "k": "Sáb 16:00",
+     "c": [
+      36,
+      26,
+      38
+     ],
+     "l": [
+      38,
+      32,
+      30
+     ],
+     "p": [
+      34,
+      29,
+      37
+     ],
+     "pa": 4,
+     "pb": 5,
+     "fa": "VDEDEE",
+     "fb": "VDDVDV",
+     "h": null,
+     "lg": "Escocia",
+     "w": "Moneda al aire entre cuarto y quinto. El Falkirk lleva cinco sin ganar; el United solo cede ante Celtic y Rangers en puntos como visitante (14).",
+     "i": "Falkirk con la defensa tocada: sin Tanser, Henderson ni Barbrook. Dundee United sin Farrugia; Cameron, lesión muscular.",
+     "q": "Contrapeso: el Falkirk no pierde en casa desde hace cinco partidos."
+    },
+    {
+     "a": "St. Johnstone",
+     "b": "Aberdeen",
+     "k": "Sáb 16:00",
+     "c": [
+      39,
+      27,
+      34
+     ],
+     "l": [
+      50,
+      26,
+      24
+     ],
+     "p": [
+      39,
+      28,
+      33
+     ],
+     "pa": 6,
+     "pb": 11,
+     "fa": "VDVDDE",
+     "fb": "DVDDED",
+     "h": [
+      10,
+      1,
+      3,
+      6
+     ],
+     "lg": "Escocia",
+     "w": "El historial y el presente se contradicen. El Aberdeen solo ha perdido una vez en 17 visitas desde 2016, pero ha ganado dos de sus últimos 20 partidos de liga fuera.",
+     "i": "St. Johnstone sin Álvarez ni Mitchell. Aberdeen sin Mayo, Ronan ni Gyamfi; Lyons, duda.",
+     "q": "Claro candidato a doble o triple."
+    },
+    {
+     "a": "Kilmarnock",
+     "b": "Rangers",
+     "k": "Sáb 18:45",
+     "c": [
+      11,
+      17,
+      72
+     ],
+     "l": [
+      12,
+      11,
+      77
+     ],
+     "p": [
+      10,
+      16,
+      74
+     ],
+     "pa": 12,
+     "pb": 1,
+     "fa": "DVDVVD",
+     "fb": "VVVVVV",
+     "h": [
+      7,
+      2,
+      0,
+      5
+     ],
+     "lg": "Escocia",
+     "w": "Fijo. El líder suma nueve victorias seguidas y no pierde desde agosto. Los diez últimos partidos en Rugby Park nunca acabaron en empate.",
+     "i": "Kilmarnock sin Stryjek. Rangers sin Dan Neil; vuelve Penrice.",
+     "q": "El Kilmarnock es último, pero ha ganado tres de los últimos cinco."
+    }
+   ],
+   "pl": {
+    "a": "Crystal Palace",
+    "b": "Arsenal",
+    "ga": [
+     43,
+     36,
+     15,
+     6
+    ],
+    "gb": [
+     12,
+     26,
+     27,
+     35
+    ],
+    "sa": "0",
+    "sb": "M",
+    "k": "Domingo 20:00",
+    "w": ""
+   },
+   "src": [],
+   "res": "122X1X221X1222",
+   "pres": "1-1"
+  },
+  {
+   "j": 33,
+   "sub": "Primera y Segunda División, del 2 al 4 de enero de 2027",
+   "close": "2027-01-02T14:00:00+01:00",
+   "upd": "31 de diciembre",
+   "m": [
+    {
+     "a": "Rayo",
+     "b": "At. Madrid",
+     "k": "Sáb 14:00",
+     "c": [
+      20,
+      24,
+      56
+     ],
+     "l": [
+      12,
+      16,
+      72
+     ],
+     "p": [
+      21,
+      26,
+      53
+     ],
+     "pa": 11,
+     "pb": 3,
+     "fa": "VEVDDV",
+     "fb": "DDEEVV",
+     "h": [
+      21,
+      6,
+      5,
+      10
+     ],
+     "lg": "Primera",
+     "w": "El Atlético es favorito, pero el 72% de apuestas al 2 es demasiado: las casas le dan un 56%. La X es la sorpresa mejor pagada.",
+     "i": "Rayo sin Luiz Felipe; Lejeune y Batalla, duda. Atlético sin Sørloth ni Hjulmand; Baena, Lookman y Hancko, pendientes.",
+     "q": "En este campo, el Atlético ha ganado 10 de 21 precedentes."
+    },
+    {
+     "a": "Levante",
+     "b": "Valencia",
+     "k": "Sáb 16:15",
+     "c": [
+      37,
+      28,
+      35
+     ],
+     "l": [
+      27,
+      34,
+      39
+     ],
+     "p": [
+      34,
+      30,
+      36
+     ],
+     "pa": 18,
+     "pb": 15,
+     "fa": "EDDDED",
+     "fb": "EVVEVD",
+     "h": [
+      18,
+      8,
+      4,
+      6
+     ],
+     "lg": "Primera",
+     "w": "Derbi muy igualado. El Levante lleva seis sin ganar y el Valencia llega mejor, y el historial en este campo es solo algo favorable al Levante (8-6).",
+     "i": "Levante sin Nacho Pérez (sancionado) ni Manu Sánchez; Toljan, duda. Valencia sin Diego López; Dieng y Jesús Vázquez, pendientes.",
+     "q": "Los dos están en la zona baja: puntos de mucho valor. Candidato a doble o triple."
+    },
+    {
+     "a": "R. Sociedad",
+     "b": "Osasuna",
+     "k": "Sáb 18:30",
+     "c": [
+      58,
+      23,
+      19
+     ],
+     "l": [
+      74,
+      17,
+      9
+     ],
+     "p": [
+      60,
+      23,
+      17
+     ],
+     "pa": 8,
+     "pb": 14,
+     "fa": "DDVVVD",
+     "fb": "EVVDDD",
+     "h": [
+      47,
+      27,
+      10,
+      10
+     ],
+     "lg": "Primera",
+     "w": "El 1 es la opción lógica: Osasuna encadena tres derrotas y pierde a dos titulares. Aun así, el público lo juega de más.",
+     "i": "Real Sociedad sin Barrenetxea; Odriozola y Ochieng, duda. Osasuna sin Moncayola ni Boyomo (sancionados).",
+     "q": "27 victorias locales en 47 precedentes en este campo."
+    },
+    {
+     "a": "Villarreal",
+     "b": "Sevilla",
+     "k": "Dom 14:00",
+     "c": [
+      49,
+      25,
+      26
+     ],
+     "l": [
+      56,
+      25,
+      19
+     ],
+     "p": [
+      48,
+      26,
+      26
+     ],
+     "pa": 7,
+     "pb": 5,
+     "fa": "VVVVEV",
+     "fb": "VVVEEV",
+     "h": [
+      25,
+      10,
+      9,
+      6
+     ],
+     "lg": "Primera",
+     "w": "Dos equipos sin derrotas en los últimos seis partidos. El Sevilla va por delante en la tabla y su 2 está poco jugado.",
+     "i": "Villarreal sin Comesaña (sancionado), Saliba ni Diatta; Veiga y Buchanan, duda. Sevilla sin Agoumé (sancionado), Peque, Alfon González ni Carmona.",
+     "q": "Duelo directo por puestos europeos."
+    },
+    {
+     "a": "Real Madrid",
+     "b": "Getafe",
+     "k": "Dom 16:15",
+     "c": [
+      87,
+      9,
+      4
+     ],
+     "l": [
+      88,
+      7,
+      5
+     ],
+     "p": [
+      86,
+      10,
+      4
+     ],
+     "pa": 2,
+     "pb": 16,
+     "fa": "VEVVVV",
+     "fb": "DDVDVV",
+     "h": [
+      21,
+      18,
+      1,
+      2
+     ],
+     "lg": "Primera",
+     "w": "Fijo. Cinco victorias en los últimos seis partidos y 18 de 21 en casa contra el Getafe.",
+     "i": "Real Madrid sin Asencio; Rodrygo y Huijsen, duda. Getafe sin Terrats (sancionado), Uche ni Juanmi.",
+     "q": "El Getafe llega con dos victorias seguidas."
+    },
+    {
+     "a": "Málaga",
+     "b": "Elche",
+     "k": "Dom 18:30",
+     "c": [
+      37,
+      27,
+      36
+     ],
+     "l": [
+      38,
+      32,
+      30
+     ],
+     "p": [
+      33,
+      30,
+      37
+     ],
+     "pa": 20,
+     "pb": 19,
+     "fa": "DVDDDD",
+     "fb": "EDDDED",
+     "h": [
+      7,
+      3,
+      1,
+      3
+     ],
+     "lg": "Primera",
+     "w": "Último contra penúltimo. El Málaga acumula cuatro derrotas seguidas y muchas bajas, así que inclino un poco la balanza hacia el Elche.",
+     "i": "Málaga sin Ochoa, Lobete, Dani Lorenzo, Ramón Enríquez ni Rafita; Dotor y Salinas, duda. Elche con Bigas y Yago Santiago en duda.",
+     "q": "Partido de máxima tensión por la permanencia. Buen sitio para un triple."
+    },
+    {
+     "a": "Racing",
+     "b": "Athletic",
+     "k": "Dom 18:30",
+     "c": [
+      23,
+      22,
+      55
+     ],
+     "l": [
+      21,
+      27,
+      52
+     ],
+     "p": [
+      23,
+      24,
+      53
+     ],
+     "pa": 12,
+     "pb": 6,
+     "fa": "VVDDED",
+     "fb": "VEVEVV",
+     "h": [
+      54,
+      20,
+      12,
+      22
+     ],
+     "lg": "Primera",
+     "w": "El Athletic llega sin perder en seis partidos y el Racing pierde a Íñigo Vicente, uno de sus jugadores clave. El 2 está bien valorado por el público.",
+     "i": "Racing sin Íñigo Vicente (sancionado) ni Mantilla; Andrés Martín, Gueye, Pablo Ramón y Pablo García, duda. Athletic sin Iñaki Williams (sancionado), Guruzeta ni De Galarreta; Laporte y Yeray, duda.",
+     "q": "Las bajas en ataque del Athletic frenan algo su ventaja."
+    },
+    {
+     "a": "Celta",
+     "b": "Deportivo",
+     "k": "Dom 21:00",
+     "c": [
+      49,
+      27,
+      24
+     ],
+     "l": [
+      44,
+      34,
+      22
+     ],
+     "p": [
+      45,
+      29,
+      26
+     ],
+     "pa": 17,
+     "pb": 13,
+     "fa": "DDDEED",
+     "fb": "DVVEVD",
+     "h": [
+      44,
+      21,
+      15,
+      8
+     ],
+     "lg": "Primera",
+     "w": "Derbi gallego. Las casas dan ventaja al Celta por jugar en casa, pero lleva seis sin ganar y el Deportivo está por encima en la tabla.",
+     "i": "Celta sin Starfelt; Aspas, Borja Iglesias y Cáceres, pendientes. Deportivo con Noé Carrillo en duda.",
+     "q": "En Balaídos, el Deportivo solo ha ganado 8 de 44."
+    },
+    {
+     "a": "Betis",
+     "b": "Alavés",
+     "k": "Lun 21:00",
+     "c": [
+      57,
+      23,
+      20
+     ],
+     "l": [
+      79,
+      13,
+      8
+     ],
+     "p": [
+      54,
+      25,
+      21
+     ],
+     "pa": 4,
+     "pb": 9,
+     "fa": "VVEEVD",
+     "fb": "VVEEVV",
+     "h": [
+      12,
+      6,
+      2,
+      4
+     ],
+     "lg": "Primera",
+     "w": "El favorito más inflado de la jornada: el público le da un 79% y las casas un 57%. El Alavés es noveno y no pierde en seis partidos.",
+     "i": "Betis con Antony, Lo Celso y Ceballos pendientes. Alavés sin Rebbach (sancionado), Garcés, Novoa ni Mikel Rodríguez.",
+     "q": "Se juega el lunes, el último de la jornada."
+    },
+    {
+     "a": "Girona",
+     "b": "Sabadell",
+     "k": "Sáb 16:15",
+     "c": [
+      50,
+      27,
+      23
+     ],
+     "l": [
+      71,
+      20,
+      9
+     ],
+     "p": [
+      47,
+      30,
+      23
+     ],
+     "pa": 7,
+     "pb": 13,
+     "fa": "DVVEDD",
+     "fb": "EEDEEV",
+     "h": [
+      6,
+      0,
+      6,
+      0
+     ],
+     "lg": "Segunda",
+     "w": "Otro favorito sobreapostado. El Girona juega sin su portero, y sus seis precedentes en casa contra el Sabadell acabaron en empate.",
+     "i": "Girona sin Gazzaniga ni Fran Beltrán (sancionados) y sin Furtado; Jastin García y Van de Beek, duda. Sabadell sin Gioacchini.",
+     "q": "El Sabadell empató cuatro de sus últimos seis: la X tiene mucho valor."
+    },
+    {
+     "a": "Valladolid",
+     "b": "Burgos",
+     "k": "Sáb 18:30",
+     "c": [
+      49,
+      27,
+      24
+     ],
+     "l": [
+      45,
+      31,
+      24
+     ],
+     "p": [
+      47,
+      28,
+      25
+     ],
+     "pa": 9,
+     "pb": 3,
+     "fa": "EVDDVV",
+     "fb": "VDDVDV",
+     "h": [
+      11,
+      8,
+      1,
+      2
+     ],
+     "lg": "Segunda",
+     "w": "El Burgos es tercero, pero llega con tres sancionados. El Valladolid ganó 8 de 11 en casa a este rival.",
+     "i": "Valladolid sin Iván Alejo (sancionado), Guille Bueno ni Dani Pérez. Burgos sin Vencedor, Galdames ni Lizancos (sancionados), ni David González.",
+     "q": "Público y casas coinciden bastante: poco valor extra."
+    },
+    {
+     "a": "Granada",
+     "b": "Almería",
+     "k": "Sáb 21:00",
+     "c": [
+      37,
+      28,
+      35
+     ],
+     "l": [
+      30,
+      33,
+      37
+     ],
+     "p": [
+      35,
+      29,
+      36
+     ],
+     "pa": 6,
+     "pb": 2,
+     "fa": "VEDEDD",
+     "fb": "VVDDED",
+     "h": [
+      10,
+      5,
+      2,
+      3
+     ],
+     "lg": "Segunda",
+     "w": "Moneda al aire. El Almería es segundo, pero los dos han ganado poco últimamente.",
+     "i": "Granada sin Rodelas; Casadesús y Pampín, duda. Almería sin Ely ni Junyent; Embarba, duda.",
+     "q": "Partido por el ascenso y derbi andaluz: doble o triple."
+    },
+    {
+     "a": "Las Palmas",
+     "b": "Tenerife",
+     "k": "Dom 18:30",
+     "c": [
+      43,
+      29,
+      28
+     ],
+     "l": [
+      57,
+      30,
+      13
+     ],
+     "p": [
+      40,
+      31,
+      29
+     ],
+     "pa": 11,
+     "pb": 14,
+     "fa": "VVDDED",
+     "fb": "VEVDEE",
+     "h": [
+      19,
+      8,
+      7,
+      4
+     ],
+     "lg": "Segunda",
+     "w": "Derbi canario con el 2 muy olvidado: las casas le dan un 28% y solo lo juega un 13%.",
+     "i": "Las Palmas sin Recoba (sancionado), Viti, Clemente, Cedeño ni Caro. Tenerife sin bajas confirmadas, con seis jugadores en duda.",
+     "q": "El mejor sitio de la jornada para buscar valor."
+    },
+    {
+     "a": "Real Oviedo",
+     "b": "Castellón",
+     "k": "Dom 18:30",
+     "c": [
+      25,
+      27,
+      48
+     ],
+     "l": [
+      20,
+      21,
+      59
+     ],
+     "p": [
+      23,
+      26,
+      51
+     ],
+     "pa": 12,
+     "pb": 1,
+     "fa": "DDEDVE",
+     "fb": "VVVVVV",
+     "h": [
+      26,
+      15,
+      9,
+      2
+     ],
+     "lg": "Segunda",
+     "w": "El líder llega con seis victorias seguidas. El historial favorece al Oviedo, pero el momento actual pesa más.",
+     "i": "Oviedo sin Samu Rodríguez (sancionado), Chris Ramos ni Dani Calvo. Castellón sin Brignani.",
+     "q": "El Castellón solo ganó 2 de 26 en este campo."
+    }
+   ],
+   "pl": {
+    "a": "Espanyol",
+    "b": "Barcelona",
+    "ga": [
+     52,
+     34,
+     11,
+     3
+    ],
+    "gb": [
+     8,
+     20,
+     25,
+     47
+    ],
+    "sa": "0",
+    "sb": "M",
+    "k": "Sábado 21:00",
+    "w": "El público carga el 1-M (un 34% de los boletos), cuando sale un 16%. El 0-M es más probable (24%) y se juega la mitad (16%). El Espanyol no tiene a Expósito, Moscardo ni Calatrava. El Barça llega sin De Jong, Christensen, Bardghji ni Gerard Martín (sancionado), y podría recuperar a Lamine Yamal."
+   },
+   "src": [
+    [
+     "La Rana de Tres Patas (casas y apostado)",
+     "https://www.laranadetrespatas.com/quiniela-inteligente"
+    ],
+    [
+     "Quiniela15 (forma e historial)",
+     "https://www.quiniela15.com/pronostico-quiniela"
+    ],
+    [
+     "Jornada Perfecta (lesionados)",
+     "https://www.jornadaperfecta.com/lesionados"
+    ],
+    [
+     "Fútbol Fantasy (lesionados)",
+     "https://www.futbolfantasy.com/laliga/lesionados"
+    ],
+    [
+     "Comunio Magazine (sancionados)",
+     "https://magazine.comunio.es/los-sancionados-de-la-jornada-18-quienes-supliran-a-inigo-vicente-cia-2/"
+    ],
+    [
+     "El Opi (bajas de Segunda)",
+     "https://www.elopi23.com/hypermotion-26-27/bajas/"
+    ]
+   ],
+   "res": "",
+   "pres": ""
+  }
+ ]
+}
