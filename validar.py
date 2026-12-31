@@ -16,6 +16,15 @@ for d in J:
             if len(m[k]) != 3 or sum(m[k]) != 100: err.append(f"{t}: {k} no suma 100")
         if any(abs(x - y) > 6 for x, y in zip(m["p"], m["c"])): err.append(t + ": p se aleja más de 6 puntos de c")
         if m["h"] and m["h"][0] != sum(m["h"][1:]): err.append(t + ": historial incoherente")
+        f = m.get("f")
+        if f:
+            for k, n in (("casa", 4), ("fuera", 4), ("xg", 4), ("desc", 2)):
+                if f.get(k) is not None and (len(f[k]) != n or not all(isinstance(x, (int, float)) and x >= 0 for x in f[k])): err.append(f"{t}: f.{k} no válido")
+            for k in ("casa", "fuera"):
+                if f.get(k) and f[k][1] > 3 * f[k][0]: err.append(f"{t}: f.{k} tiene más puntos de los posibles")
+            for b in (f.get("bl") or []) + (f.get("bv") or []):
+                if not (0 <= b["min"] <= 100 and 0 <= b["gol"] <= 100 and 0 <= b.get("pr", 1) <= 1): err.append(f"{t}: baja no válida ({b.get('n')})")
+            if not -1 <= (f.get("mot") or 0) <= 1: err.append(t + ": motivación fuera de rango")
         if not all(re.fullmatch("[VED]{6}", m[k]) for k in ("fa", "fb")): err.append(t + ": forma no tiene 6 letras")
     p = d["pl"]
     if p["sa"] not in list("012M") or p["sb"] not in list("012M"): err.append(n + ": pleno no válido")
