@@ -7,6 +7,9 @@ Idea: las cuotas ya recogen casi todo lo conocido, así que las estadísticas so
 Los pesos son un punto de partida razonado, no están ajustados con datos históricos. La fuerza total de la corrección (K)
 sí se aprende: cuando hay 5 jornadas cerradas con f, se elige la que mejor habría funcionado, y puede llegar a 0.
 
+REGLA DEL USUARIO: solo cuenta lo actual. Usa únicamente datos de la temporada en curso y de los jugadores que están hoy en cada
+plantilla. El historial de años anteriores (h) no entra en el cálculo, la app no lo enseña y no se debe citar en los textos w, i ni q.
+
 Campos de f (todos admiten null si no hay dato; nunca se inventan):
   casa, fuera   [partidos, puntos, goles a favor, goles en contra] del local EN CASA y del visitante FUERA, esta liga
   xg            [xG a favor local, xG en contra local, xG a favor visitante, xG en contra visitante] por partido, últimos 5
