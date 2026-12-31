@@ -14,6 +14,7 @@ for d in J:
     if not re.fullmatch(r"([1X2]{14})?", d["res"]): err.append(n + ": res debe estar vacío o tener 14 signos")
     for m in d["m"]:
         t = f"{n} {m['a']}-{m['b']}"
+        if not isinstance(m["k"], str) or not re.search(r"\d{1,2}:\d\d", m["k"]): err.append(t + ": falta el día y la hora (k)")
         for k in "clp":
             if len(m[k]) != 3 or sum(m[k]) != 100: err.append(f"{t}: {k} no suma 100")
         if any(abs(x - y) > 6 for x, y in zip(m["p"], m["c"])): err.append(t + ": p se aleja más de 6 puntos de c")

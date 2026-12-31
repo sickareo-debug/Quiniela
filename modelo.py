@@ -104,7 +104,7 @@ def main():
             if d["res"] or datetime.fromisoformat(d["close"]) < datetime.now(timezone.utc): continue
             for m in d["m"]:
                 if not m.get("f"): print(f"  J{d['j']} {m['a']}-{m['b']}: sin f, se deja igual"); continue
-                r = factores(m); m["p"], _ = mover(m["c"], sum(r.values()), k); m["fac"] = {a: round(b, 3) for a, b in r.items()}; m["k"] = k
+                r = factores(m); m["p"], _ = mover(m["c"], sum(r.values()), k); m["fac"] = {a: round(b, 3) for a, b in r.items()}; m["fk"] = k
                 print(f"  J{d['j']} {m['a']}-{m['b']}: casas {m['c']} -> nuestra {m['p']}  {m['fac']}")
         json.dump(D, open(F, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     elif sys.argv[1:] == ["archivar"]:

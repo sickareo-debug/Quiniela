@@ -508,14 +508,14 @@
       56
      ],
      "l": [
-      12,
-      16,
-      72
+      11,
+      15,
+      74
      ],
      "p": [
-      21,
-      26,
-      53
+      17,
+      23,
+      60
      ],
      "pa": 11,
      "pb": 3,
@@ -528,9 +528,60 @@
       10
      ],
      "lg": "Primera",
-     "w": "El Atlético es favorito, pero el 72% de apuestas al 2 es demasiado: las casas le dan un 56%. La X es la sorpresa mejor pagada.",
-     "i": "Rayo sin Luiz Felipe; Lejeune y Batalla, duda. Atlético sin Sørloth ni Hjulmand; Baena, Lookman y Hancko, pendientes.",
-     "q": "En este campo, el Atlético ha ganado 10 de 21 precedentes."
+     "w": "El Atlético es el segundo mejor visitante: 24 puntos de 30 fuera, con 20 goles a favor y 9 en contra. El Rayo se defiende en casa (16 puntos de 27), pero ha encajado 16 goles allí.",
+     "i": "Rayo sin Luiz Felipe; Lejeune (94% de los minutos) y Batalla, duda. Atlético sin Hjulmand ni Sørloth; Baena, con 7 goles y 4 asistencias, muy difícil que llegue; Hancko y Lookman, pendientes.",
+     "q": "Los dos llegan con 13 días de descanso. El público juega el 2 un 74% y las casas le dan un 56%.",
+     "f": {
+      "casa": [
+       9,
+       16,
+       14,
+       16
+      ],
+      "fuera": [
+       10,
+       24,
+       20,
+       9
+      ],
+      "xg": null,
+      "desc": [
+       13,
+       13
+      ],
+      "bl": [
+       {
+        "n": "Lejeune",
+        "min": 94,
+        "gol": 0,
+        "por": false,
+        "pr": 0.5
+       },
+       {
+        "n": "Batalla",
+        "min": 10,
+        "gol": 0,
+        "por": false,
+        "pr": 0.5
+       },
+       {
+        "n": "Luiz Felipe",
+        "min": 0,
+        "gol": 0,
+        "por": false,
+        "pr": 1
+       }
+      ],
+      "bv": null,
+      "mot": 0
+     },
+     "fac": {
+      "campo": -0.056,
+      "goles": -0.075,
+      "forma": -0.0,
+      "descanso": 0.0
+     },
+     "fk": 1.0
     },
     {
      "a": "Levante",
@@ -542,14 +593,14 @@
       35
      ],
      "l": [
-      27,
+      26,
       34,
-      39
+      40
      ],
      "p": [
-      34,
-      30,
-      36
+      32,
+      28,
+      40
      ],
      "pa": 18,
      "pb": 15,
@@ -562,9 +613,83 @@
       6
      ],
      "lg": "Primera",
-     "w": "Derbi muy igualado. El Levante lleva seis sin ganar y el Valencia llega mejor, y el historial en este campo es solo algo favorable al Levante (8-6).",
-     "i": "Levante sin Nacho Pérez (sancionado) ni Manu Sánchez; Toljan, duda. Valencia sin Diego López; Dieng y Jesús Vázquez, pendientes.",
-     "q": "Los dos están en la zona baja: puntos de mucho valor. Candidato a doble o triple."
+     "w": "Nuestros datos giran el partido hacia el Valencia, que suma 14 puntos de 24 fuera. El Levante solo lleva 9 de 24 en casa, donde ha encajado 19 goles, y no gana desde hace seis partidos.",
+     "i": "Levante sin Nacho Pérez (sancionado, 68% de los minutos) ni Manu Sánchez (61%); Toljan y Oriol Rey, duda. Valencia sin Diego López, Dieng ni Jesús Vázquez, que han jugado poco.",
+     "q": "Partido muy abierto entre dos equipos de la zona baja: buen sitio para un doble o un triple.",
+     "f": {
+      "casa": [
+       8,
+       9,
+       18,
+       19
+      ],
+      "fuera": [
+       8,
+       14,
+       11,
+       8
+      ],
+      "xg": null,
+      "desc": [
+       13,
+       14
+      ],
+      "bl": [
+       {
+        "n": "Nacho Pérez",
+        "min": 68,
+        "gol": 6,
+        "por": false,
+        "pr": 1
+       },
+       {
+        "n": "Manu Sánchez",
+        "min": 61,
+        "gol": 0,
+        "por": false,
+        "pr": 1
+       },
+       {
+        "n": "Toljan",
+        "min": 41,
+        "gol": 3,
+        "por": false,
+        "pr": 0.5
+       },
+       {
+        "n": "Oriol Rey",
+        "min": 54,
+        "gol": 3,
+        "por": false,
+        "pr": 0.5
+       }
+      ],
+      "bv": [
+       {
+        "n": "Dieng",
+        "min": 16,
+        "gol": 0,
+        "por": false,
+        "pr": 1
+       },
+       {
+        "n": "Jesús Vázquez",
+        "min": 25,
+        "gol": 0,
+        "por": false,
+        "pr": 1
+       }
+      ],
+      "mot": 0
+     },
+     "fac": {
+      "campo": -0.056,
+      "goles": -0.055,
+      "forma": -0.043,
+      "descanso": 0.0,
+      "bajas": -0.068
+     },
+     "fk": 1.0
     },
     {
      "a": "R. Sociedad",
@@ -576,14 +701,14 @@
       19
      ],
      "l": [
-      74,
+      75,
       17,
-      9
+      8
      ],
      "p": [
-      60,
-      23,
-      17
+      62,
+      22,
+      16
      ],
      "pa": 8,
      "pb": 14,
@@ -596,9 +721,69 @@
       10
      ],
      "lg": "Primera",
-     "w": "El 1 es la opción lógica: Osasuna encadena tres derrotas y pierde a dos titulares. Aun así, el público lo juega de más.",
-     "i": "Real Sociedad sin Barrenetxea; Odriozola y Ochieng, duda. Osasuna sin Moncayola ni Boyomo (sancionados).",
-     "q": "27 victorias locales en 47 precedentes en este campo."
+     "w": "Osasuna es muy flojo fuera: 4 puntos de 24 y 25 goles encajados en 8 partidos, y llega con tres derrotas seguidas. La Real suma 16 puntos de 27 en casa.",
+     "i": "Real sin Barrenetxea (2 goles y 2 asistencias); Ochieng (1 y 3) y Odriozola, duda. Osasuna sin Moncayola (84% de los minutos) ni Boyomo (62%), sancionados.",
+     "q": "El 1 es lógico, pero el público lo juega un 75% y las casas le dan un 58%.",
+     "f": {
+      "casa": [
+       9,
+       16,
+       12,
+       15
+      ],
+      "fuera": [
+       8,
+       4,
+       8,
+       25
+      ],
+      "xg": null,
+      "desc": [
+       14,
+       14
+      ],
+      "bl": [
+       {
+        "n": "Barrenetxea",
+        "min": 39,
+        "gol": 8,
+        "por": false,
+        "pr": 1
+       },
+       {
+        "n": "Ochieng",
+        "min": 29,
+        "gol": 8,
+        "por": false,
+        "pr": 0.5
+       }
+      ],
+      "bv": [
+       {
+        "n": "Moncayola",
+        "min": 84,
+        "gol": 0,
+        "por": false,
+        "pr": 1
+       },
+       {
+        "n": "Boyomo",
+        "min": 62,
+        "gol": 0,
+        "por": false,
+        "pr": 1
+       }
+      ],
+      "mot": 0
+     },
+     "fac": {
+      "campo": 0.039,
+      "goles": 0.06,
+      "forma": 0.019,
+      "descanso": 0.0,
+      "bajas": -0.008
+     },
+     "fk": 1.0
     },
     {
      "a": "Villarreal",
@@ -610,13 +795,13 @@
       26
      ],
      "l": [
-      56,
+      57,
       25,
-      19
+      18
      ],
      "p": [
-      48,
-      26,
+      49,
+      25,
       26
      ],
      "pa": 7,
@@ -630,9 +815,74 @@
       6
      ],
      "lg": "Primera",
-     "w": "Dos equipos sin derrotas en los últimos seis partidos. El Sevilla va por delante en la tabla y su 2 está poco jugado.",
-     "i": "Villarreal sin Comesaña (sancionado), Saliba ni Diatta; Veiga y Buchanan, duda. Sevilla sin Agoumé (sancionado), Peque, Alfon González ni Carmona.",
-     "q": "Duelo directo por puestos europeos."
+     "w": "Las estadísticas apenas mueven el pronóstico de las casas. El Villarreal suma 13 puntos de 24 en casa y el Sevilla, 12 de 24 fuera. Ninguno ha perdido en los últimos seis partidos.",
+     "i": "Villarreal sin Comesaña (sancionado), Saliba ni Diatta; Buchanan, duda. Sevilla sin Agoumé (sancionado, 98% de los minutos), Peque, Alfon González ni Carmona; Miguel Sierra, duda.",
+     "q": "Duelo directo por Europa, con 15 días de descanso para ambos.",
+     "f": {
+      "casa": [
+       8,
+       13,
+       13,
+       8
+      ],
+      "fuera": [
+       8,
+       12,
+       14,
+       14
+      ],
+      "xg": null,
+      "desc": [
+       15,
+       15
+      ],
+      "bl": null,
+      "bv": [
+       {
+        "n": "Agoumé",
+        "min": 98,
+        "gol": 2,
+        "por": false,
+        "pr": 1
+       },
+       {
+        "n": "Peque",
+        "min": 17,
+        "gol": 6,
+        "por": false,
+        "pr": 1
+       },
+       {
+        "n": "Alfon González",
+        "min": 4,
+        "gol": 0,
+        "por": false,
+        "pr": 1
+       },
+       {
+        "n": "Carmona",
+        "min": 6,
+        "gol": 0,
+        "por": false,
+        "pr": 1
+       },
+       {
+        "n": "Miguel Sierra",
+        "min": 39,
+        "gol": 4,
+        "por": false,
+        "pr": 0.5
+       }
+      ],
+      "mot": 0
+     },
+     "fac": {
+      "campo": -0.019,
+      "goles": 0.001,
+      "forma": 0.011,
+      "descanso": 0.0
+     },
+     "fk": 1.0
     },
     {
      "a": "Real Madrid",
@@ -644,14 +894,14 @@
       4
      ],
      "l": [
-      88,
-      7,
-      5
+      91,
+      5,
+      4
      ],
      "p": [
-      86,
-      10,
-      4
+      89,
+      8,
+      3
      ],
      "pa": 2,
      "pb": 16,
@@ -664,28 +914,57 @@
       2
      ],
      "lg": "Primera",
-     "w": "Fijo. Cinco victorias en los últimos seis partidos y 18 de 21 en casa contra el Getafe.",
-     "i": "Real Madrid sin Asencio; Rodrygo y Huijsen, duda. Getafe sin Terrats (sancionado), Uche ni Juanmi.",
-     "q": "El Getafe llega con dos victorias seguidas."
+     "w": "Fijo. El Madrid suma 21 puntos de 24 en casa, con 25 goles a favor y 6 en contra. El Getafe no ha marcado fuera en 8 partidos y solo ha sacado 1 punto.",
+     "i": "Real Madrid sin Asencio; Huijsen (82% de los minutos) y Rodrygo, duda. Getafe sin Terrats (sancionado), Uche ni Juanmi.",
+     "q": "El Getafe llega con dos victorias seguidas, pero sus buenos números son en casa.",
+     "f": {
+      "casa": [
+       8,
+       21,
+       25,
+       6
+      ],
+      "fuera": [
+       8,
+       1,
+       0,
+       16
+      ],
+      "xg": null,
+      "desc": [
+       14,
+       14
+      ],
+      "bl": null,
+      "bv": null,
+      "mot": 0
+     },
+     "fac": {
+      "campo": 0.075,
+      "goles": 0.075,
+      "forma": 0.03,
+      "descanso": 0.0
+     },
+     "fk": 1.0
     },
     {
      "a": "Málaga",
      "b": "Elche",
      "k": "Dom 18:30",
      "c": [
-      37,
+      38,
       27,
-      36
+      35
      ],
      "l": [
-      38,
-      32,
+      37,
+      33,
       30
      ],
      "p": [
       33,
-      30,
-      37
+      27,
+      40
      ],
      "pa": 20,
      "pb": 19,
@@ -698,28 +977,109 @@
       3
      ],
      "lg": "Primera",
-     "w": "Último contra penúltimo. El Málaga acumula cuatro derrotas seguidas y muchas bajas, así que inclino un poco la balanza hacia el Elche.",
-     "i": "Málaga sin Ochoa, Lobete, Dani Lorenzo, Ramón Enríquez ni Rafita; Dotor y Salinas, duda. Elche con Bigas y Yago Santiago en duda.",
-     "q": "Partido de máxima tensión por la permanencia. Buen sitio para un triple."
+     "w": "El Málaga no ha ganado en casa: 3 puntos de 24 y 22 goles encajados. El Elche es penúltimo, pero fuera rinde mucho mejor (10 puntos de 27, 11 goles a favor y 11 en contra).",
+     "i": "Málaga sin Rafita (62% de los minutos), Dani Lorenzo (61%), Ramón Enríquez, Ochoa ni Lobete; Dotor (2 goles) y Salinas, duda. En el Elche, Bigas y Yago Santiago, duda.",
+     "q": "Último contra penúltimo: mucha tensión y poca fiabilidad. Buen sitio para un triple.",
+     "f": {
+      "casa": [
+       8,
+       3,
+       9,
+       22
+      ],
+      "fuera": [
+       9,
+       10,
+       11,
+       11
+      ],
+      "xg": null,
+      "desc": [
+       14,
+       14
+      ],
+      "bl": [
+       {
+        "n": "Dani Lorenzo",
+        "min": 61,
+        "gol": 0,
+        "por": false,
+        "pr": 1
+       },
+       {
+        "n": "Ramón Enríquez",
+        "min": 30,
+        "gol": 5,
+        "por": false,
+        "pr": 1
+       },
+       {
+        "n": "Rafita",
+        "min": 62,
+        "gol": 5,
+        "por": false,
+        "pr": 1
+       },
+       {
+        "n": "Lobete",
+        "min": 0,
+        "gol": 0,
+        "por": false,
+        "pr": 1
+       },
+       {
+        "n": "Dotor",
+        "min": 59,
+        "gol": 9,
+        "por": false,
+        "pr": 0.5
+       },
+       {
+        "n": "José Salinas",
+        "min": 40,
+        "gol": 0,
+        "por": false,
+        "pr": 0.5
+       }
+      ],
+      "bv": [
+       {
+        "n": "Bigas",
+        "min": 19,
+        "gol": 0,
+        "por": false,
+        "pr": 0.5
+       }
+      ],
+      "mot": 0
+     },
+     "fac": {
+      "campo": -0.062,
+      "goles": -0.075,
+      "forma": 0.003,
+      "descanso": 0.0,
+      "bajas": -0.101
+     },
+     "fk": 1.0
     },
     {
      "a": "Racing",
      "b": "Athletic",
      "k": "Dom 18:30",
      "c": [
-      23,
       22,
+      23,
       55
      ],
      "l": [
-      21,
+      20,
       27,
-      52
+      53
      ],
      "p": [
-      23,
-      24,
-      53
+      19,
+      22,
+      59
      ],
      "pa": 12,
      "pb": 6,
@@ -732,18 +1092,97 @@
       22
      ],
      "lg": "Primera",
-     "w": "El Athletic llega sin perder en seis partidos y el Racing pierde a Íñigo Vicente, uno de sus jugadores clave. El 2 está bien valorado por el público.",
-     "i": "Racing sin Íñigo Vicente (sancionado) ni Mantilla; Andrés Martín, Gueye, Pablo Ramón y Pablo García, duda. Athletic sin Iñaki Williams (sancionado), Guruzeta ni De Galarreta; Laporte y Yeray, duda.",
-     "q": "Las bajas en ataque del Athletic frenan algo su ventaja."
+     "w": "El Athletic no pierde desde hace seis partidos y suma 12 puntos de 24 fuera. El Racing aguanta en casa (14 de 24), aunque ha encajado 15 goles allí.",
+     "i": "Racing sin Íñigo Vicente (sancionado, 92% de los minutos y 5 asistencias) ni Mantilla; cuatro dudas más. Athletic sin Iñaki Williams (sancionado, 14% de los goles y asistencias), Guruzeta, De Galarreta ni Gerenabarrena; Laporte y Yeray, duda.",
+     "q": "El Racing descansa 15 días y el Athletic, 13. Las bajas de los dos no cuentan en el cálculo porque faltan datos completos del Racing.",
+     "f": {
+      "casa": [
+       8,
+       14,
+       15,
+       15
+      ],
+      "fuera": [
+       8,
+       12,
+       14,
+       10
+      ],
+      "xg": null,
+      "desc": [
+       15,
+       13
+      ],
+      "bl": null,
+      "bv": [
+       {
+        "n": "Iñaki Williams",
+        "min": 81,
+        "gol": 14,
+        "por": false,
+        "pr": 1
+       },
+       {
+        "n": "Guruzeta",
+        "min": 12,
+        "gol": 0,
+        "por": false,
+        "pr": 1
+       },
+       {
+        "n": "Ruiz de Galarreta",
+        "min": 48,
+        "gol": 5,
+        "por": false,
+        "pr": 1
+       },
+       {
+        "n": "Gerenabarrena",
+        "min": 59,
+        "gol": 2,
+        "por": false,
+        "pr": 1
+       },
+       {
+        "n": "Beñat Prados",
+        "min": 18,
+        "gol": 0,
+        "por": false,
+        "pr": 1
+       },
+       {
+        "n": "Laporte",
+        "min": 87,
+        "gol": 5,
+        "por": false,
+        "pr": 0.5
+       },
+       {
+        "n": "Yeray",
+        "min": 34,
+        "gol": 2,
+        "por": false,
+        "pr": 0.5
+       }
+      ],
+      "mot": 0
+     },
+     "fac": {
+      "campo": -0.013,
+      "goles": -0.055,
+      "forma": -0.043,
+      "descanso": 0.0
+     },
+     "fk": 1.0
     },
     {
      "a": "Celta",
      "b": "Deportivo",
      "k": "Dom 21:00",
      "c": [
-      49,
+      50,
       27,
-      24
+      23
      ],
      "l": [
       44,
@@ -751,8 +1190,8 @@
       22
      ],
      "p": [
-      45,
-      29,
+      47,
+      27,
       26
      ],
      "pa": 17,
@@ -766,9 +1205,67 @@
       8
      ],
      "lg": "Primera",
-     "w": "Derbi gallego. Las casas dan ventaja al Celta por jugar en casa, pero lleva seis sin ganar y el Deportivo está por encima en la tabla.",
-     "i": "Celta sin Starfelt; Aspas, Borja Iglesias y Cáceres, pendientes. Deportivo con Noé Carrillo en duda.",
-     "q": "En Balaídos, el Deportivo solo ha ganado 8 de 44."
+     "w": "El Celta juega en casa, pero solo ha sumado 9 puntos de 27 allí y lleva seis partidos sin ganar. El Deportivo va por encima en la tabla y suma 9 de 24 fuera.",
+     "i": "Celta sin Starfelt; Aspas, Borja Iglesias y Cáceres, duda. En el Deportivo, Noé Carrillo y Ximo Navarro, duda.",
+     "q": "Derbi gallego con 14 días de descanso para ambos. El 2 y la X ganan algo de peso.",
+     "f": {
+      "casa": [
+       9,
+       9,
+       10,
+       10
+      ],
+      "fuera": [
+       8,
+       9,
+       10,
+       12
+      ],
+      "xg": null,
+      "desc": [
+       14,
+       14
+      ],
+      "bl": [
+       {
+        "n": "Starfelt",
+        "min": 16,
+        "gol": 4,
+        "por": false,
+        "pr": 1
+       },
+       {
+        "n": "Aspas",
+        "min": 27,
+        "gol": 8,
+        "por": false,
+        "pr": 0.5
+       },
+       {
+        "n": "Borja Iglesias",
+        "min": 6,
+        "gol": 0,
+        "por": false,
+        "pr": 0.5
+       },
+       {
+        "n": "Cáceres",
+        "min": 38,
+        "gol": 0,
+        "por": false,
+        "pr": 0.5
+       }
+      ],
+      "bv": null,
+      "mot": 0
+     },
+     "fac": {
+      "campo": -0.031,
+      "goles": -0.017,
+      "forma": -0.038,
+      "descanso": 0.0
+     },
+     "fk": 1.0
     },
     {
      "a": "Betis",
@@ -780,14 +1277,14 @@
       20
      ],
      "l": [
-      79,
-      13,
-      8
+      81,
+      12,
+      7
      ],
      "p": [
-      54,
-      25,
-      21
+      58,
+      23,
+      19
      ],
      "pa": 4,
      "pb": 9,
@@ -800,27 +1297,78 @@
       4
      ],
      "lg": "Primera",
-     "w": "El favorito más inflado de la jornada: el público le da un 79% y las casas un 57%. El Alavés es noveno y no pierde en seis partidos.",
-     "i": "Betis con Antony, Lo Celso y Ceballos pendientes. Alavés sin Rebbach (sancionado), Garcés, Novoa ni Mikel Rodríguez.",
-     "q": "Se juega el lunes, el último de la jornada."
+     "w": "El Betis suma 16 puntos de 24 en casa y el Alavés, 7 de 24 fuera, aunque llega sin perder en seis partidos. Buen favorito, pero no tanto como dice el público.",
+     "i": "Betis con Antony, Lo Celso y Ceballos en duda (entre los tres, 1 gol y 4 asistencias). Alavés sin Rebbach (sancionado), Garcés, Novoa ni Mikel Rodríguez.",
+     "q": "El favorito más sobreapostado: 81% del público por un 57% de las casas. Se juega el lunes.",
+     "f": {
+      "casa": [
+       8,
+       16,
+       13,
+       10
+      ],
+      "fuera": [
+       8,
+       7,
+       9,
+       15
+      ],
+      "xg": null,
+      "desc": [
+       14,
+       15
+      ],
+      "bl": [
+       {
+        "n": "Antony",
+        "min": 56,
+        "gol": 4,
+        "por": false,
+        "pr": 0.5
+       },
+       {
+        "n": "Lo Celso",
+        "min": 6,
+        "gol": 2,
+        "por": false,
+        "pr": 0.5
+       },
+       {
+        "n": "Ceballos",
+        "min": 19,
+        "gol": 4,
+        "por": false,
+        "pr": 0.5
+       }
+      ],
+      "bv": null,
+      "mot": 0
+     },
+     "fac": {
+      "campo": 0.031,
+      "goles": 0.026,
+      "forma": -0.02,
+      "descanso": 0.0
+     },
+     "fk": 1.0
     },
     {
      "a": "Girona",
      "b": "Sabadell",
      "k": "Sáb 16:15",
      "c": [
-      50,
+      51,
       27,
-      23
+      22
      ],
      "l": [
-      71,
-      20,
-      9
+      73,
+      19,
+      8
      ],
      "p": [
-      47,
-      30,
+      50,
+      27,
       23
      ],
      "pa": 7,
@@ -834,9 +1382,72 @@
       0
      ],
      "lg": "Segunda",
-     "w": "Otro favorito sobreapostado. El Girona juega sin su portero, y sus seis precedentes en casa contra el Sabadell acabaron en empate.",
-     "i": "Girona sin Gazzaniga ni Fran Beltrán (sancionados) y sin Furtado; Jastin García y Van de Beek, duda. Sabadell sin Gioacchini.",
-     "q": "El Sabadell empató cuatro de sus últimos seis: la X tiene mucho valor."
+     "w": "El Girona es fuerte en casa (20 puntos de 30, 20 goles a favor y 8 en contra), pero pierde a su portero titular y eso borra la ventaja. El Sabadell encaja poco: 11 goles en 10 salidas.",
+     "i": "Girona sin Gazzaniga (portero, 96% de los minutos) ni Fran Beltrán (83%), sancionados, ni Furtado; Jastin García y Van de Beek, duda. Sabadell sin Gioacchini; Bonaldo y Nuamah, duda.",
+     "q": "El público juega el 1 un 73% y las casas le dan un 51%. El Sabadell ha empatado 10 de 19: ojo a la X.",
+     "f": {
+      "casa": [
+       10,
+       20,
+       20,
+       8
+      ],
+      "fuera": [
+       10,
+       8,
+       6,
+       11
+      ],
+      "xg": null,
+      "desc": null,
+      "bl": [
+       {
+        "n": "Gazzaniga",
+        "min": 96,
+        "gol": 2,
+        "por": true,
+        "pr": 1
+       },
+       {
+        "n": "Fran Beltrán",
+        "min": 83,
+        "gol": 4,
+        "por": false,
+        "pr": 1
+       },
+       {
+        "n": "Jastin García",
+        "min": 5,
+        "gol": 2,
+        "por": false,
+        "pr": 0.5
+       },
+       {
+        "n": "Van de Beek",
+        "min": 26,
+        "gol": 6,
+        "por": false,
+        "pr": 0.5
+       }
+      ],
+      "bv": [
+       {
+        "n": "Gioacchini",
+        "min": 18,
+        "gol": 9,
+        "por": false,
+        "pr": 1
+       }
+      ],
+      "mot": 0
+     },
+     "fac": {
+      "campo": 0.035,
+      "goles": 0.055,
+      "forma": -0.007,
+      "bajas": -0.099
+     },
+     "fk": 1.0
     },
     {
      "a": "Valladolid",
@@ -853,9 +1464,9 @@
       24
      ],
      "p": [
-      47,
-      28,
-      25
+      53,
+      26,
+      21
      ],
      "pa": 9,
      "pb": 3,
@@ -868,9 +1479,100 @@
       2
      ],
      "lg": "Segunda",
-     "w": "El Burgos es tercero, pero llega con tres sancionados. El Valladolid ganó 8 de 11 en casa a este rival.",
-     "i": "Valladolid sin Iván Alejo (sancionado), Guille Bueno ni Dani Pérez. Burgos sin Vencedor, Galdames ni Lizancos (sancionados), ni David González.",
-     "q": "Público y casas coinciden bastante: poco valor extra."
+     "w": "El Burgos es tercero gracias a su campo: fuera solo suma 7 puntos de 24, con 7 goles a favor. El Valladolid lleva 18 de 27 en casa y 20 goles.",
+     "i": "Valladolid sin Iván Alejo (sancionado, 85% de los minutos), Guille Bueno ni Dani Pérez; Ponceau (3 goles y 6 asistencias) y De Rooij, duda. Burgos sin Vencedor (77%), Galdames ni Lizancos, sancionados, ni David González (3 goles).",
+     "q": "El 1 se juega un 45%, menos de lo que le dan las casas (49%): de los pocos favoritos con valor.",
+     "f": {
+      "casa": [
+       9,
+       18,
+       20,
+       13
+      ],
+      "fuera": [
+       8,
+       7,
+       7,
+       13
+      ],
+      "xg": null,
+      "desc": null,
+      "bl": [
+       {
+        "n": "Iván Alejo",
+        "min": 85,
+        "gol": 4,
+        "por": false,
+        "pr": 1
+       },
+       {
+        "n": "Dani Pérez",
+        "min": 26,
+        "gol": 0,
+        "por": false,
+        "pr": 1
+       },
+       {
+        "n": "De Rooij",
+        "min": 18,
+        "gol": 0,
+        "por": false,
+        "pr": 0.5
+       },
+       {
+        "n": "Ponceau",
+        "min": 87,
+        "gol": 17,
+        "por": false,
+        "pr": 0.5
+       }
+      ],
+      "bv": [
+       {
+        "n": "Vencedor",
+        "min": 77,
+        "gol": 2,
+        "por": false,
+        "pr": 1
+       },
+       {
+        "n": "Lizancos",
+        "min": 53,
+        "gol": 0,
+        "por": false,
+        "pr": 1
+       },
+       {
+        "n": "Galdames",
+        "min": 55,
+        "gol": 2,
+        "por": false,
+        "pr": 1
+       },
+       {
+        "n": "David González",
+        "min": 49,
+        "gol": 9,
+        "por": false,
+        "pr": 1
+       },
+       {
+        "n": "Grego Sierra",
+        "min": 71,
+        "gol": 0,
+        "por": false,
+        "pr": 0.5
+       }
+      ],
+      "mot": 0
+     },
+     "fac": {
+      "campo": 0.031,
+      "goles": 0.046,
+      "forma": 0.007,
+      "bajas": 0.033
+     },
+     "fk": 1.0
     },
     {
      "a": "Granada",
@@ -882,14 +1584,14 @@
       35
      ],
      "l": [
-      30,
-      33,
+      29,
+      34,
       37
      ],
      "p": [
       35,
-      29,
-      36
+      28,
+      37
      ],
      "pa": 6,
      "pb": 2,
@@ -902,28 +1604,57 @@
       3
      ],
      "lg": "Segunda",
-     "w": "Moneda al aire. El Almería es segundo, pero los dos han ganado poco últimamente.",
+     "w": "Muy igualado. El Granada suma 17 puntos de 27 en casa y el Almería, 16 de 27 fuera. El Granada ha ganado uno de los últimos seis partidos y el Almería, dos.",
      "i": "Granada sin Rodelas; Casadesús y Pampín, duda. Almería sin Ely ni Junyent; Embarba, duda.",
-     "q": "Partido por el ascenso y derbi andaluz: doble o triple."
+     "q": "El Granada descansa 13 días y el Almería, 14. Partido por el ascenso: doble o triple.",
+     "f": {
+      "casa": [
+       9,
+       17,
+       13,
+       8
+      ],
+      "fuera": [
+       9,
+       16,
+       12,
+       9
+      ],
+      "xg": null,
+      "desc": [
+       13,
+       14
+      ],
+      "bl": null,
+      "bv": null,
+      "mot": 0
+     },
+     "fac": {
+      "campo": -0.019,
+      "goles": -0.019,
+      "forma": -0.009,
+      "descanso": 0.0
+     },
+     "fk": 1.0
     },
     {
      "a": "Las Palmas",
      "b": "Tenerife",
      "k": "Dom 18:30",
      "c": [
-      43,
+      44,
       29,
-      28
+      27
      ],
      "l": [
-      57,
+      58,
       30,
-      13
+      12
      ],
      "p": [
-      40,
-      31,
-      29
+      45,
+      29,
+      26
      ],
      "pa": 11,
      "pb": 14,
@@ -936,9 +1667,34 @@
       4
      ],
      "lg": "Segunda",
-     "w": "Derbi canario con el 2 muy olvidado: las casas le dan un 28% y solo lo juega un 13%.",
-     "i": "Las Palmas sin Recoba (sancionado), Viti, Clemente, Cedeño ni Caro. Tenerife sin bajas confirmadas, con seis jugadores en duda.",
-     "q": "El mejor sitio de la jornada para buscar valor."
+     "w": "Derbi canario con el 2 muy olvidado. Las Palmas suma 15 puntos de 27 en casa y el Tenerife, 9 de 27 fuera, con 18 goles encajados.",
+     "i": "Las Palmas sin Recoba (sancionado), Viti, Clemente, Cedeño ni Caro; Miyashiro, duda. Tenerife sin bajas confirmadas, con seis jugadores en duda.",
+     "q": "El 2 lo juega un 12% y las casas le dan un 27%: el mayor hueco para buscar valor.",
+     "f": {
+      "casa": [
+       9,
+       15,
+       13,
+       10
+      ],
+      "fuera": [
+       9,
+       9,
+       11,
+       18
+      ],
+      "xg": null,
+      "desc": null,
+      "bl": null,
+      "bv": null,
+      "mot": 0
+     },
+     "fac": {
+      "campo": 0.008,
+      "goles": 0.026,
+      "forma": -0.013
+     },
+     "fk": 1.0
     },
     {
      "a": "Real Oviedo",
@@ -950,14 +1706,14 @@
       48
      ],
      "l": [
-      20,
+      19,
       21,
-      59
+      60
      ],
      "p": [
-      23,
+      21,
       26,
-      51
+      53
      ],
      "pa": 12,
      "pb": 1,
@@ -970,18 +1726,43 @@
       2
      ],
      "lg": "Segunda",
-     "w": "El líder llega con seis victorias seguidas. El historial favorece al Oviedo, pero el momento actual pesa más.",
-     "i": "Oviedo sin Samu Rodríguez (sancionado), Chris Ramos ni Dani Calvo. Castellón sin Brignani.",
-     "q": "El Castellón solo ganó 2 de 26 en este campo."
+     "w": "El Castellón, líder, llega con seis victorias seguidas y es el mejor visitante: 23 puntos de 30, con 16 goles a favor y 5 en contra. El Oviedo solo suma 12 de 27 en casa.",
+     "i": "Oviedo sin Samu Rodríguez (sancionado), Chris Ramos ni Dani Calvo; Pedrola y Aisar, duda. Castellón sin Brignani; Rêgo y Juanjo Nieto, duda.",
+     "q": "El público ya lo sabe: juega el 2 un 60%.",
+     "f": {
+      "casa": [
+       9,
+       12,
+       12,
+       10
+      ],
+      "fuera": [
+       10,
+       23,
+       16,
+       5
+      ],
+      "xg": null,
+      "desc": null,
+      "bl": null,
+      "bv": null,
+      "mot": 0
+     },
+     "fac": {
+      "campo": -0.073,
+      "goles": -0.074,
+      "forma": -0.06
+     },
+     "fk": 1.0
     }
    ],
    "pl": {
     "a": "Espanyol",
     "b": "Barcelona",
     "ga": [
-     52,
+     51,
      34,
-     11,
+     12,
      3
     ],
     "gb": [
@@ -993,7 +1774,7 @@
     "sa": "0",
     "sb": "M",
     "k": "Sábado 21:00",
-    "w": "El público carga el 1-M (un 34% de los boletos), cuando sale un 16%. El 0-M es más probable (24%) y se juega la mitad (16%). El Espanyol no tiene a Expósito, Moscardo ni Calatrava. El Barça llega sin De Jong, Christensen, Bardghji ni Gerard Martín (sancionado), y podría recuperar a Lamine Yamal."
+    "w": "El público carga el 1-M (cerca de un 36%), cuando las casas le dan un 16%. El 0-M es el marcador más probable (24%) y se juega menos (17%). El Espanyol solo ha marcado 7 goles en 8 partidos en casa y no tiene a Expósito, Moscardo ni Calatrava. El Barça lleva 35 goles en 8 salidas; no tiene a De Jong, Christensen, Bardghji ni Gerard Martín (sancionado)."
    },
    "src": [
     [
@@ -1013,12 +1794,32 @@
      "https://www.futbolfantasy.com/laliga/lesionados"
     ],
     [
-     "Comunio Magazine (sancionados)",
-     "https://magazine.comunio.es/los-sancionados-de-la-jornada-18-quienes-supliran-a-inigo-vicente-cia-2/"
-    ],
-    [
      "El Opi (bajas de Segunda)",
      "https://www.elopi23.com/hypermotion-26-27/bajas/"
+    ],
+    [
+     "BetBrothers (sancionados)",
+     "https://betbrothers.es/noticias/sancionados-apercibidos-laliga-jornada-18/"
+    ],
+    [
+     "LaLiga Stats (casa y fuera)",
+     "https://laligastats.com/es/clasificacion/"
+    ],
+    [
+     "LaLiga (Segunda, casa y fuera)",
+     "https://www.laliga.com/en-GB/laliga-hypermotion/standing"
+    ],
+    [
+     "LaLiga (minutos y goles de jugadores)",
+     "https://www.laliga.com/en-GB/clubs/girona-fc/stats"
+    ],
+    [
+     "OddAlerts (goles y asistencias)",
+     "https://www.oddalerts.com/players/spain-la-liga"
+    ],
+    [
+     "UEFA (resultados de Copa)",
+     "https://es.uefa.com/uefachampionsleague/news/02ac-22461fee1195-c15949e9fd88-1000--copa-del-rey-2026-27-guia-completa-calendario-horarios-res/"
     ]
    ],
    "res": "",
