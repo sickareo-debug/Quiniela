@@ -1,6 +1,7 @@
 """Calcula nuestra probabilidad (p) de cada partido de la jornada abierta a partir de las casas (c) y de las estadísticas (f).
 
 Uso:  python3 modelo.py calcular   -> rellena p en las jornadas sin resultado y sin cerrar que tengan f
+      python3 modelo.py archivar   -> guarda en historico/ las jornadas cerradas viejas, para que la app descargue poco
       python3 modelo.py evaluar    -> compara nuestros pronósticos con los de las casas y el público en las jornadas cerradas
 
 Idea: las cuotas ya recogen casi todo lo conocido, así que las estadísticas solo las corrigen un poco.
@@ -8,7 +9,8 @@ Los pesos son un punto de partida razonado, no están ajustados con datos histó
 sí se aprende: cuando hay 5 jornadas cerradas con f, se elige la que mejor habría funcionado, y puede llegar a 0.
 
 REGLA DEL USUARIO: solo cuenta lo actual. Usa únicamente datos de la temporada en curso y de los jugadores que están hoy en cada
-plantilla. El historial de años anteriores (h) no entra en el cálculo, la app no lo enseña y no se debe citar en los textos w, i ni q.
+plantilla. Al empezar una temporada todo se renueva: equipos, plantillas, clasificación y estadísticas parten de cero, y mientras un
+equipo lleve menos de 4 partidos sus campos casa, fuera, bl y bv se dejan en null (manda la casa de apuestas). El historial de años anteriores (h) no entra en el cálculo, la app no lo enseña y no se debe citar en los textos w, i ni q.
 
 Campos de f (todos admiten null si no hay dato; nunca se inventan):
   casa, fuera   [partidos, puntos, goles a favor, goles en contra] del local EN CASA y del visitante FUERA, esta liga
@@ -18,13 +20,29 @@ Campos de f (todos admiten null si no hay dato; nunca se inventan):
                 "gol": % de los goles y asistencias de su equipo (0-100), "por": true si es el portero titular, "pr": probabilidad de no jugar (0-1)}]
   mot           motivación de -1 (mucho más el visitante) a 1 (mucho más el local); 0 si es pareja
 """
-import json, math, sys
+import json, math, os, sys
 from datetime import datetime, timezone
 
-F = "jornadas.json"
+F, DIR, ULTIMAS, MEMORIA = "jornadas.json", "historico", 6, 60
 PESO = {"campo": .05, "goles": .05, "xg": .05, "forma": .03, "descanso": .015, "bajas": .30, "motivacion": .04}
 TOPE_DELTA, TOPE_PUNTOS, MIN_JORNADAS = .22, 6, 5
 lim = lambda x, a: max(-a, min(a, x))
+
+
+def temporada(d):
+    """De julio a junio, según la fecha de cierre: 2026-08 y 2027-05 son 2026/27. No hay que escribirla ni cambiarla a mano."""
+    y, m = int(d["close"][:4]), int(d["close"][5:7])
+    a = y if m >= 7 else y - 1
+    return f"{a}/{(a + 1) % 100:02d}"
+
+
+def archivo():
+    """Todas las jornadas archivadas, de cualquier temporada."""
+    if not os.path.isdir(DIR): return []
+    return [d for n in sorted(os.listdir(DIR)) if n.endswith(".json") for d in json.load(open(os.path.join(DIR, n), encoding="utf-8"))["jornadas"]]
+
+
+def aciertos(d, k): return sum(m[k].index(max(m[k])) == "1X2".index(d["res"][i]) for i, m in enumerate(d["m"]))
 
 
 def baja(l):
@@ -42,8 +60,8 @@ def factores(m):
         r["goles"] = PESO["goles"] * lim(((ca[2] - ca[3]) / ca[0] - .3) - ((fu[2] - fu[3]) / fu[0] + .3), 1.5)
     x = f.get("xg")
     if x: r["xg"] = PESO["xg"] * lim((x[0] - x[1]) - (x[2] - x[3]), 1.5)
-    pt = lambda s: sum({"V": 3, "E": 1, "D": 0}[c] * (1 + i / 5) for i, c in enumerate(s)) / 9          # lo reciente pesa el doble
-    r["forma"] = PESO["forma"] * lim(pt(m["fa"]) - pt(m["fb"]), 2)
+    pt = lambda s: sum({"V": 3, "E": 1, "D": 0}[c] * (1 + i / 5) for i, c in enumerate(s)) / sum(1 + i / 5 for i in range(len(s)))  # lo reciente pesa el doble
+    if min(len(m["fa"]), len(m["fb"])) >= 3: r["forma"] = PESO["forma"] * lim(pt(m["fa"]) - pt(m["fb"]), 2)
     d = f.get("desc")
     if d: r["descanso"] = PESO["descanso"] * (min(d[0], 7) - min(d[1], 7))                             # más de 7 días ya no ayuda
     if f.get("bl") is not None and f.get("bv") is not None: r["bajas"] = PESO["bajas"] * (baja(f["bv"]) - baja(f["bl"]))
@@ -69,6 +87,7 @@ def perdida(q, r): return -math.log(max(q["1X2".index(r)], .5) / 100)
 
 def fuerza(J):
     """K entre 0 y 1,5 con menor error en las jornadas cerradas con f; con pocas, 1. Se mezcla con 1 para no sobreajustar."""
+    J = sorted((d for d in J if d["res"]), key=lambda d: d["close"])[-MEMORIA:]                          # como mucho, el último año
     P = [(m["c"], sum(factores(m).values()), d["res"][i]) for d in J if d["res"] for i, m in enumerate(d["m"]) if m.get("f")]
     n = sum(1 for d in J if d["res"] and any(m.get("f") for m in d["m"]))
     if n < MIN_JORNADAS: return 1.0, n
@@ -80,7 +99,7 @@ def fuerza(J):
 def main():
     D = json.load(open(F, encoding="utf-8")); J = D["jornadas"]
     if sys.argv[1:] == ["calcular"]:
-        k, n = fuerza(J); print(f"Fuerza de la corrección: {k} (jornadas cerradas con estadísticas: {n})")
+        k, n = fuerza(archivo() + J); print(f"Fuerza de la corrección: {k} (jornadas cerradas con estadísticas: {n})")
         for d in J:
             if d["res"] or datetime.fromisoformat(d["close"]) < datetime.now(timezone.utc): continue
             for m in d["m"]:
@@ -88,7 +107,19 @@ def main():
                 r = factores(m); m["p"], _ = mover(m["c"], sum(r.values()), k); m["fac"] = {a: round(b, 3) for a, b in r.items()}; m["k"] = k
                 print(f"  J{d['j']} {m['a']}-{m['b']}: casas {m['c']} -> nuestra {m['p']}  {m['fac']}")
         json.dump(D, open(F, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    elif sys.argv[1:] == ["archivar"]:
+        viejas = sorted((d for d in J if d["res"]), key=lambda d: d["close"])[:-ULTIMAS]
+        for d in viejas:
+            t = temporada(d); os.makedirs(DIR, exist_ok=True); n = os.path.join(DIR, t.replace("/", "-") + ".json")
+            A = json.load(open(n, encoding="utf-8")) if os.path.exists(n) else {"jornadas": []}
+            A["jornadas"] = sorted([x for x in A["jornadas"] if x["j"] != d["j"]] + [d], key=lambda x: x["close"])
+            json.dump(A, open(n, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+            R = [x for x in D.get("resumen", []) if (x["t"], x["j"]) != (t, d["j"])]
+            D["resumen"] = R + [{"t": t, "j": d["j"], **{k: aciertos(d, k) for k in "pcl"}}]
+        D["jornadas"] = [d for d in J if d not in viejas]
+        json.dump(D, open(F, "w", encoding="utf-8"), ensure_ascii=False, indent=1); print(f"Archivadas {len(viejas)}; quedan {len(D['jornadas'])}")
     elif sys.argv[1:] == ["evaluar"]:
+        J = archivo() + J
         T = {"p": [0, 0], "c": [0, 0], "l": [0, 0]}; N = 0
         for d in J:
             for i, m in enumerate(d["m"]) if d["res"] else []:
